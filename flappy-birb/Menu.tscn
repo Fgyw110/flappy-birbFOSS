@@ -1,0 +1,247 @@
+[gd_scene format=3 uid="uid://dwa7kqmlwiitd"]
+
+[ext_resource type="Script" uid="uid://c28nxn6ykdw0o" path="res://menu.gd" id="1_dolsu"]
+[ext_resource type="Texture2D" uid="uid://suj5kw7p8u8m" path="res://title.png" id="1_uubjt"]
+[ext_resource type="PackedScene" uid="uid://drouj7488ac4y" path="res://Objects/Birb/birbs rig.tscn" id="2_5yleq"]
+[ext_resource type="Script" uid="uid://b5lop5y7ufph7" path="res://setVolue.gd" id="2_dlksc"]
+[ext_resource type="Texture2D" uid="uid://xgs1ktomne2g" path="res://assets/images/lever.png" id="2_n4eug"]
+[ext_resource type="Script" uid="uid://8exnd4uxb7nr" path="res://panel.gd" id="3_cx167"]
+[ext_resource type="Texture2D" uid="uid://dufnr56npdya6" path="res://assets/images/assest.png" id="3_ylpcl"]
+[ext_resource type="Script" uid="uid://df7kgx6ll8nxc" path="res://script/playmusicclass.gd" id="8_5p1lm"]
+[ext_resource type="AudioStream" uid="uid://b3u01r2qpfqli" path="res://assets/sounds/music/birbmenu.mp3" id="9_1igrg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ylpcl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1igrg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1igrg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dolsu"]
+atlas = ExtResource("3_ylpcl")
+region = Rect2(21, 509, 148, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5p1lm"]
+atlas = ExtResource("3_ylpcl")
+region = Rect2(201, 514, 114, 76)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5yleq"]
+atlas = ExtResource("3_ylpcl")
+region = Rect2(351, 504, 123, 103)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cx167"]
+atlas = ExtResource("3_ylpcl")
+region = Rect2(25, 629, 97, 102)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tb60q"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1igrg"]
+atlas = ExtResource("3_ylpcl")
+region = Rect2(315, 639, 104, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ylpcl"]
+atlas = ExtResource("3_ylpcl")
+region = Rect2(165, 601, 129, 118)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlksc"]
+atlas = ExtResource("2_n4eug")
+region = Rect2(9, 55, 18, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcwhg"]
+atlas = ExtResource("2_n4eug")
+region = Rect2(32, 32, 16, 16)
+
+[node name="Node2D" type="Node2D" unique_id=1173453826]
+script = ExtResource("1_dolsu")
+
+[node name="Title" type="Sprite2D" parent="." unique_id=80484663]
+position = Vector2(238, 111)
+scale = Vector2(1.40625, 1.40625)
+texture = ExtResource("1_uubjt")
+
+[node name="Birbs body" parent="." unique_id=896020735 instance=ExtResource("2_5yleq")]
+position = Vector2(442.00003, 424.00003)
+scale = Vector2(-20, 20)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1723588042]
+position = Vector2(300, 240)
+
+[node name="play" type="Button" parent="." unique_id=2093591021]
+offset_left = 49.0
+offset_top = 347.0
+offset_right = 209.0
+offset_bottom = 431.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ylpcl")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1igrg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1igrg")
+icon = SubResource("AtlasTexture_dolsu")
+
+[node name="play2" type="Button" parent="." unique_id=956917766]
+offset_left = 59.0
+offset_top = 242.0
+offset_right = 219.0
+offset_bottom = 326.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ylpcl")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1igrg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1igrg")
+icon = SubResource("AtlasTexture_5p1lm")
+
+[node name="Panel" type="Panel" parent="." unique_id=7196807]
+visible = false
+offset_left = -17.0
+offset_top = -6.0
+offset_right = 621.0
+offset_bottom = 511.0
+script = ExtResource("3_cx167")
+
+[node name="Label" type="Label" parent="Panel" unique_id=1584867513]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 27.0
+offset_right = 487.0
+offset_bottom = 132.0
+theme_override_constants/outline_size = 25
+text = "Settings"
+resize_font_to_fit = true
+maximum_font_size = 1000
+
+[node name="shake" type="TextureRect" parent="Panel" unique_id=26893641]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 318.0
+offset_right = 217.0
+offset_bottom = 421.0
+texture = SubResource("AtlasTexture_5yleq")
+
+[node name="No" type="TextureRect" parent="Panel" unique_id=697173026]
+visible = false
+layout_mode = 0
+offset_left = 101.0
+offset_top = 315.0
+offset_right = 224.0
+offset_bottom = 418.0
+texture = SubResource("AtlasTexture_cx167")
+
+[node name="Cam" type="Button" parent="Panel" unique_id=1048157705]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 289.0
+offset_right = 239.0
+offset_bottom = 449.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ylpcl")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tb60q")
+
+[node name="Leave" type="Button" parent="Panel" unique_id=1366998609]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 23.0
+offset_right = 616.0
+offset_bottom = 133.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ylpcl")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_tb60q")
+
+[node name="No2" type="TextureRect" parent="Panel/Leave" unique_id=367724509]
+show_behind_parent = true
+layout_mode = 0
+offset_right = 123.0
+offset_bottom = 103.0
+texture = SubResource("AtlasTexture_cx167")
+
+[node name="TextureRect2" type="TextureRect" parent="Panel" unique_id=1062721243]
+layout_mode = 0
+offset_left = 294.0
+offset_top = 217.0
+offset_right = 423.0
+offset_bottom = 335.0
+texture = SubResource("AtlasTexture_1igrg")
+
+[node name="TextureRect3" type="TextureRect" parent="Panel" unique_id=1025456040]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 218.0
+offset_right = 599.0
+offset_bottom = 336.0
+texture = SubResource("AtlasTexture_ylpcl")
+
+[node name="Node2D" type="Node2D" parent="Panel" unique_id=1641877330 node_paths=PackedStringArray("labe")]
+position = Vector2(348, 434)
+scale = Vector2(2, 2)
+script = ExtResource("2_dlksc")
+soundname = "Music"
+labe = NodePath("../musvol")
+
+[node name="middel" type="Marker2D" parent="Panel/Node2D" unique_id=1174145050]
+position = Vector2(0, 20)
+scale = Vector2(2, 2)
+
+[node name="bottem" type="Sprite2D" parent="Panel/Node2D" unique_id=1893021546]
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_dlksc")
+
+[node name="pontcenter" type="Marker2D" parent="Panel/Node2D" unique_id=343872553]
+scale = Vector2(2, 2)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Panel/Node2D/pontcenter" unique_id=235417055]
+position = Vector2(0, -3)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_hcwhg")
+
+[node name="Pointknob" type="Marker2D" parent="Panel/Node2D/pontcenter/Sprite2D2" unique_id=1606765422]
+position = Vector2(0, -8)
+
+[node name="Node2D2" type="Node2D" parent="Panel" unique_id=1605965984 node_paths=PackedStringArray("labe")]
+position = Vector2(531, 435)
+scale = Vector2(2, 2)
+script = ExtResource("2_dlksc")
+soundname = "SFX"
+labe = NodePath("../musvol2")
+
+[node name="middel" type="Marker2D" parent="Panel/Node2D2" unique_id=765157688]
+position = Vector2(0, 20)
+scale = Vector2(2, 2)
+
+[node name="bottem" type="Sprite2D" parent="Panel/Node2D2" unique_id=184957177]
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_dlksc")
+
+[node name="pontcenter" type="Marker2D" parent="Panel/Node2D2" unique_id=1040738006]
+scale = Vector2(2, 2)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Panel/Node2D2/pontcenter" unique_id=1171691735]
+position = Vector2(0, -3)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_hcwhg")
+
+[node name="Pointknob" type="Marker2D" parent="Panel/Node2D2/pontcenter/Sprite2D2" unique_id=190833982]
+position = Vector2(0, -8)
+
+[node name="musvol" type="Label" parent="Panel" unique_id=31659110]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 329.0
+offset_right = 414.0
+offset_bottom = 404.0
+theme_override_constants/outline_size = 15
+text = "100"
+resize_font_to_fit = true
+maximum_font_size = 302
+
+[node name="musvol2" type="Label" parent="Panel" unique_id=1409849891]
+layout_mode = 0
+offset_left = 472.0
+offset_top = 325.0
+offset_right = 590.0
+offset_bottom = 400.0
+theme_override_constants/outline_size = 15
+text = "100"
+resize_font_to_fit = true
+maximum_font_size = 302
+
+[node name="musictoplay" type="Node2D" parent="." unique_id=1524844405]
+script = ExtResource("8_5p1lm")
+musicToPlay = ExtResource("9_1igrg")
+metadata/_custom_type_script = "uid://df7kgx6ll8nxc"

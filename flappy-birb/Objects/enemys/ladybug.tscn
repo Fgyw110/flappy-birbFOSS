@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bot1o35ik638d"]
+
+[ext_resource type="Script" uid="uid://c7i1mcv8ypoqm" path="res://script/EnemyClass.gd" id="1_yvwxs"]
+[ext_resource type="Texture2D" uid="uid://caboyo2t61bys" path="res://assets/images/enemys.png" id="2_50wgy"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6pqfy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pqfy"]
+atlas = ExtResource("2_50wgy")
+region = Rect2(14, 6, 20, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yvwxs"]
+size = Vector2(20, 9)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=468961764 node_paths=PackedStringArray("HitBox", "attachDBtimer", "sprite", "Labe") groups=["Enemys"]]
+script = ExtResource("1_yvwxs")
+Type = 1
+maxcranklevelweekness = 3
+HitBox = NodePath("Area2D")
+attachDBtimer = NodePath("Timer")
+sprite = NodePath("Sprite2D")
+Labe = NodePath("Label")
+metadata/_custom_type_script = "uid://c7i1mcv8ypoqm"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1158686444]
+shape = SubResource("CircleShape2D_6pqfy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1591509894]
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_6pqfy")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=757894336]
+scale = Vector2(0.68000084, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=416303214]
+position = Vector2(9, 0)
+shape = SubResource("RectangleShape2D_yvwxs")
+
+[node name="Timer" type="Timer" parent="." unique_id=1383305598]
+one_shot = true
+
+[node name="Label" type="Label" parent="." unique_id=1507069870]
+offset_left = -20.0
+offset_top = -32.0
+offset_right = 20.0
+offset_bottom = -9.0
+text = "11"
+horizontal_alignment = 1

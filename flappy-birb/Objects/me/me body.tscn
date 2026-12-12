@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cebyout4ijmmg"]
+
+[ext_resource type="Texture2D" uid="uid://4j2vby3ennxb" path="res://assets/images/me.png" id="1_p18ij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kj11h"]
+atlas = ExtResource("1_p18ij")
+region = Rect2(8, 55, 49, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p18ij"]
+atlas = ExtResource("1_p18ij")
+region = Rect2(33, 28, 8, 7)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7fe8f"]
+atlas = ExtResource("1_p18ij")
+region = Rect2(82, 70, 6, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mqqi"]
+atlas = ExtResource("1_p18ij")
+region = Rect2(113, 64, 4, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_llo4t"]
+atlas = ExtResource("1_p18ij")
+region = Rect2(87, 113, 10, 13)
+
+[node name="Node2D" type="Node2D" unique_id=468806927]
+scale = Vector2(0.5, 0.5)
+
+[node name="body" type="Sprite2D" parent="." unique_id=214189976]
+texture = SubResource("AtlasTexture_kj11h")
+
+[node name="eys2" type="Sprite2D" parent="body" unique_id=986391846]
+position = Vector2(6, -8)
+texture = SubResource("AtlasTexture_p18ij")
+
+[node name="arm2" type="Marker2D" parent="body" unique_id=1759566786]
+show_behind_parent = true
+position = Vector2(-12, 3)
+
+[node name="arm2" type="Sprite2D" parent="body/arm2" unique_id=2030813055]
+position = Vector2(0, 13)
+texture = SubResource("AtlasTexture_7fe8f")
+flip_h = true
+
+[node name="leg" type="Node2D" parent="body" unique_id=1365311291]
+show_behind_parent = true
+position = Vector2(-5, 14)
+
+[node name="leg" type="Sprite2D" parent="body/leg" unique_id=752604228]
+position = Vector2(0, 14)
+texture = SubResource("AtlasTexture_1mqqi")
+
+[node name="feet" type="Sprite2D" parent="body/leg" unique_id=1719488561]
+position = Vector2(-2, 30)
+scale = Vector2(0.735, 0.735)
+texture = SubResource("AtlasTexture_llo4t")
+
+[node name="leg2" type="Node2D" parent="body" unique_id=496379449]
+show_behind_parent = true
+position = Vector2(4, 14)
+
+[node name="leg" type="Sprite2D" parent="body/leg2" unique_id=2109372185]
+position = Vector2(0, 14)
+texture = SubResource("AtlasTexture_1mqqi")
+
+[node name="feet" type="Sprite2D" parent="body/leg2" unique_id=557461862]
+position = Vector2(-2, 30)
+scale = Vector2(0.735, 0.735)
+texture = SubResource("AtlasTexture_llo4t")
+
+[node name="arm1" type="Marker2D" parent="body" unique_id=194624259]
+position = Vector2(11, 5)
+
+[node name="arm" type="Sprite2D" parent="body/arm1" unique_id=1747520742]
+position = Vector2(1, 11)
+texture = SubResource("AtlasTexture_7fe8f")
+
+[node name="eys" type="Sprite2D" parent="body" unique_id=420775145]
+position = Vector2(-22, -8)
+texture = SubResource("AtlasTexture_p18ij")

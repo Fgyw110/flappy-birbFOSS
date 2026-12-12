@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://5rut0j6lnhpr"]
+
+[ext_resource type="Script" uid="uid://cwjdyvsjpswwh" path="res://Objects/eneitys/bullet.gd" id="1_i8y4l"]
+[ext_resource type="Texture2D" uid="uid://ctilv54ixylmh" path="res://assets/images/assest.png" id="1_nde1f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eij28"]
+size = Vector2(3, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pqfy"]
+atlas = ExtResource("1_nde1f")
+region = Rect2(200, 254, 44, 80)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1811693123]
+script = ExtResource("1_i8y4l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=564454523]
+position = Vector2(-0.5, 0.5)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_eij28")
+disabled = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1903536772]
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=619875480]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_eij28")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=57146838]
+rotation = 1.5707964
+scale = Vector2(0.25, 0.25)
+texture = SubResource("AtlasTexture_6pqfy")
+
+[node name="Timer" type="Timer" parent="." unique_id=2114925036]
+wait_time = 25.0
+autostart = true

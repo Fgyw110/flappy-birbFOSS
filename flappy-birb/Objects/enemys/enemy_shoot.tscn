@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b8x5olge4vt1i"]
+
+[ext_resource type="Script" uid="uid://c7i1mcv8ypoqm" path="res://script/EnemyClass.gd" id="1_gtbhq"]
+[ext_resource type="Texture2D" uid="uid://dvosffs4txqqp" path="res://assets/images/guy with gun test.png" id="2_f6tw5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_syo4v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pqfy"]
+atlas = ExtResource("2_f6tw5")
+region = Rect2(13, 10, 48, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f6tw5"]
+atlas = ExtResource("2_f6tw5")
+region = Rect2(67, 11, 57, 49)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1002152625 node_paths=PackedStringArray("attachDBtimer", "sprite", "Labe", "shootpoivt")]
+script = ExtResource("1_gtbhq")
+Health = 5.0
+Dis = 250.0
+mincranklevelweekness = 4
+maxcranklevelweekness = 6
+attachDBtimer = NodePath("Timer")
+sprite = NodePath("Sprite2D")
+Labe = NodePath("Label")
+shootpoivt = NodePath("Marker2D")
+metadata/_custom_type_script = "uid://c7i1mcv8ypoqm"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=139027494]
+position = Vector2(0, 5)
+shape = SubResource("CircleShape2D_syo4v")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=335593957]
+position = Vector2(18, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1757318106]
+position = Vector2(3, 3)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_6pqfy")
+
+[node name="shoot" type="Sprite2D" parent="." unique_id=435476980]
+visible = false
+position = Vector2(-1, 3)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_f6tw5")
+
+[node name="Timer" type="Timer" parent="." unique_id=1409686748]
+wait_time = 5.0
+one_shot = true
+
+[node name="Label" type="Label" parent="." unique_id=428443971]
+offset_left = -20.0
+offset_top = -32.0
+offset_right = 20.0
+offset_bottom = -9.0
+text = "11"
+horizontal_alignment = 1

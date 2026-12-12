@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://re3tleei1e2v"
+path="res://.godot/imported/some forest idk.mp3-d00cbac0727ffcfdfe81f0fa3423b993.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/music/some forest idk.mp3"
+dest_files=["res://.godot/imported/some forest idk.mp3-d00cbac0727ffcfdfe81f0fa3423b993.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

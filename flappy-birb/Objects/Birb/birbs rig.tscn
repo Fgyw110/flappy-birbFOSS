@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://drouj7488ac4y"]
+
+[ext_resource type="Texture2D" uid="uid://boc7c5g26ncdo" path="res://assets/images/test lil guy birb.png" id="4_8h4ge"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_itiw0"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(89, 241, 26, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3pqv"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(74, 286, 27, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(29, 302, 11, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hxy7x"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(44, 217, 11, 53)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ejuw"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(152, 280, 89, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbggi"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(164, 385, 77, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abu1u"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(166, 57, 73, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkhcb"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(27, 364, 95, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nhc6h"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(152, 280, 89, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pqfy"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(20, 10, 68, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dsn7f"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(100, 15, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhw2m"]
+atlas = ExtResource("4_8h4ge")
+region = Rect2(43, 125, 67, 42)
+
+[node name="Birbs body" type="Node2D" unique_id=896020735]
+
+[node name="Leg1" type="Node2D" parent="." unique_id=738456256]
+
+[node name="Toe1" type="Sprite2D" parent="Leg1" unique_id=1277911226]
+position = Vector2(-4.000001, 7.999998)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_itiw0")
+
+[node name="Toe2" type="Sprite2D" parent="Leg1" unique_id=809927446]
+position = Vector2(-4, 9)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_i3pqv")
+
+[node name="Toe3" type="Sprite2D" parent="Leg1" unique_id=1457310871]
+position = Vector2(-5, 9)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_onrkg")
+
+[node name="Legup" type="Sprite2D" parent="Leg1" unique_id=666206964]
+position = Vector2(-5.0000005, 5.999998)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_hxy7x")
+
+[node name="Leg2" type="Node2D" parent="." unique_id=526945812]
+position = Vector2(3, -1)
+
+[node name="Toe1" type="Sprite2D" parent="Leg2" unique_id=748740894]
+position = Vector2(-4.000001, 7.999998)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_itiw0")
+
+[node name="Toe2" type="Sprite2D" parent="Leg2" unique_id=1853951315]
+position = Vector2(-4, 9)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_i3pqv")
+
+[node name="Toe3" type="Sprite2D" parent="Leg2" unique_id=203927783]
+position = Vector2(-5, 9)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_onrkg")
+
+[node name="Legup" type="Sprite2D" parent="Leg2" unique_id=441019039]
+position = Vector2(-5.0000005, 5.999998)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_hxy7x")
+
+[node name="Body" type="Sprite2D" parent="." unique_id=841025567]
+position = Vector2(-2.9999998, 3)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_8ejuw")
+
+[node name="tail" type="Sprite2D" parent="Body" unique_id=14169199]
+show_behind_parent = true
+position = Vector2(-50, -19.999996)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_pbggi")
+
+[node name="Wing2" type="Node2D" parent="." unique_id=821600255]
+position = Vector2(-3, 3)
+
+[node name="wing1" type="Sprite2D" parent="Wing2" unique_id=1258716821]
+position = Vector2(-1.0000002, 1.0000002)
+scale = Vector2(0.05, 0.05)
+texture = SubResource("AtlasTexture_abu1u")
+
+[node name="Hair" type="Sprite2D" parent="." unique_id=852192520]
+position = Vector2(-2, -6)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_pkhcb")
+
+[node name="Head" type="Sprite2D" parent="." unique_id=1539513725]
+position = Vector2(0.37999916, -1.5865164)
+rotation = -3.106574
+scale = Vector2(0.105, 0.105)
+texture = SubResource("AtlasTexture_nhc6h")
+
+[node name="Eye1" type="Sprite2D" parent="." unique_id=1648645075]
+position = Vector2(-3, 1.1920929e-07)
+scale = Vector2(0.07, 0.07)
+texture = SubResource("AtlasTexture_6pqfy")
+
+[node name="InEye1" type="Sprite2D" parent="Eye1" unique_id=352510178]
+position = Vector2(-14.285713, 14.285711)
+scale = Vector2(1.4285715, 1.4285715)
+texture = SubResource("AtlasTexture_dsn7f")
+
+[node name="Eye2" type="Sprite2D" parent="." unique_id=215309971]
+position = Vector2(4, -3.9999998)
+scale = Vector2(0.07, 0.07)
+texture = SubResource("AtlasTexture_6pqfy")
+
+[node name="InEye2" type="Sprite2D" parent="Eye2" unique_id=2067874388]
+position = Vector2(14.285713, -14.285717)
+scale = Vector2(1.4285715, 1.4285715)
+texture = SubResource("AtlasTexture_dsn7f")
+
+[node name="Beak" type="Sprite2D" parent="." unique_id=1455981668]
+position = Vector2(2.999999, -9.536743e-07)
+scale = Vector2(0.1, 0.1)
+texture = SubResource("AtlasTexture_uhw2m")

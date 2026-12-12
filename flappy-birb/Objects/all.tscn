@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://j6mxjrjlqp3f"]
+
+[ext_resource type="AudioStream" uid="uid://b3u01r2qpfqli" path="res://assets/sounds/music/birbmenu.mp3" id="1_1x4yv"]
+[ext_resource type="Script" uid="uid://chgsxu82p6m3v" path="res://Objects/all.gd" id="2_kdi7p"]
+
+[node name="All" type="AudioStreamPlayer" unique_id=1141951656]
+stream = ExtResource("1_1x4yv")
+bus = &"Music"
+script = ExtResource("2_kdi7p")

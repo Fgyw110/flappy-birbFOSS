@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://2cf4jcsberek"]
+
+[ext_resource type="Script" uid="uid://c7i1mcv8ypoqm" path="res://script/EnemyClass.gd" id="1_oajec"]
+[ext_resource type="Texture2D" uid="uid://wmiy4375o5p3" path="res://assets/images/dummy.png" id="2_eyybq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6pqfy"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=411794394 node_paths=PackedStringArray("sprite", "Labe")]
+script = ExtResource("1_oajec")
+SmartLevel = 0
+sprite = NodePath("Sprite2D")
+Labe = NodePath("Label")
+metadata/_custom_type_script = "uid://c7i1mcv8ypoqm"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=858083613]
+shape = SubResource("CircleShape2D_6pqfy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1489949113]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_eyybq")
+
+[node name="Label" type="Label" parent="." unique_id=710139164]
+offset_left = -20.0
+offset_top = -32.0
+offset_right = 20.0
+offset_bottom = -9.0
+text = "11"
+horizontal_alignment = 1

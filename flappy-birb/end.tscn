@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b33yhdssxv5qv"]
+
+[ext_resource type="Script" uid="uid://df7kgx6ll8nxc" path="res://script/playmusicclass.gd" id="1_egc6y"]
+[ext_resource type="AudioStream" uid="uid://b3u01r2qpfqli" path="res://assets/sounds/music/birbmenu.mp3" id="2_lt2ag"]
+
+[node name="Node2D" type="Node2D" unique_id=1715667449]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1417530802]
+position = Vector2(299, 239)
+
+[node name="Label" type="Label" parent="." unique_id=1686456804]
+offset_left = 154.0
+offset_top = 61.0
+offset_right = 466.0
+offset_bottom = 171.0
+text = "the end"
+resize_font_to_fit = true
+maximum_font_size = 1000
+
+[node name="Label2" type="Label" parent="." unique_id=1127919785]
+offset_left = 58.0
+offset_top = 186.0
+offset_right = 370.0
+offset_bottom = 427.0
+text = "art and music made by Fgyw110
+
+shaders made by @triangledevv and @sakurap3 (hit effect)
+and @niwho (reflection) found on godotshaders.com
+
+credit to @NADLABS for the simple knob script tutorial on yt and @curtjs for the camera shake tutorial
+
+
+thanks for playing!"
+resize_font_to_fit = true
+maximum_font_size = 1000
+
+[node name="musictoplay" type="Node2D" parent="." unique_id=894922267]
+script = ExtResource("1_egc6y")
+musicToPlay = ExtResource("2_lt2ag")
+metadata/_custom_type_script = "uid://df7kgx6ll8nxc"
