@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bxe0gdeacqnna" path="res://assets/images/me.png" id="5_nqe8q"]
 [ext_resource type="Texture2D" uid="uid://boc7c5g26ncdo" path="res://assets/images/test lil guy birb.png" id="6_ovb06"]
 [ext_resource type="Script" uid="uid://df7kgx6ll8nxc" path="res://script/playmusicclass.gd" id="7_be5b3"]
+[ext_resource type="AudioStream" uid="uid://dvin4x3inpwb1" path="res://assets/sounds/music/bossbutdone.mp3" id="8_m2hx1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4k540"]
 texture = ExtResource("2_be5b3")
@@ -1811,8 +1812,8 @@ tracks/55/keys = {
 "times": PackedFloat32Array(0.37, 4.4, 9.233334, 14.6, 18.133333, 20.666666, 23.6, 27.033333),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": ["Birb:just please dont do that again Dev...", "look, it.. just i need somthing that cranks.....", "Birb:... you know what, look a this
-", "WHAT IS IN YOUR BUTT!?!?", "Birb:idk some random dial", "so.. you used the dia from the settings menu to hit me?", "Birb:I guess... i just found it in a cave..", "you know what, i guess you get to live another day..."]
+"values": ["Birb:just please dont do that again Dev...", "look, its that.. I just need somthing that cranks.....", "Birb:... you know what, look at this
+", "WHAT IS IN YOUR BUTT!?!?", "Birb:idk some random dial", "so.. you used the dial from the settings menu to hit me?", "Birb:I guess... i just found it in a cave..", "you know what, i guess you get to live another day..."]
 }
 tracks/56/type = "value"
 tracks/56/imported = false
@@ -2892,5 +2893,5 @@ resize_font_to_fit = true
 
 [node name="musictoplay" type="Node2D" parent="." unique_id=831219971]
 script = ExtResource("7_be5b3")
-playing = false
+musicToPlay = ExtResource("8_m2hx1")
 metadata/_custom_type_script = "uid://df7kgx6ll8nxc"

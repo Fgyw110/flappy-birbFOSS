@@ -1812,8 +1812,7 @@ tracks/61/keys = {
 "times": PackedFloat32Array(0, 1.01, 4.96, 9.433333, 10.934039, 13.966666, 17.966667, 23, 26.5),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": ["", "Birb:wait wheres the tree?, 
-my bed :(", "...", "Birb:Dev-", "Birb, this game sucks", "i dont think i was able to fit this game to the theam..", "im just going to delete this game if i cant find anything.....", "Birb:nah your not doing that!", "Birb:if you try to, ima just  beat  yo ass"]
+"values": ["", "Birb:wait wheres the tree?, where im i?", "...", "Birb:Dev-", "Birb, this game sucks", "i dont think im able to fit this game to the theam..", "im just going to delete this game, i give up", "Birb:nah you're not doing that!", "Birb:if you try to, ima just beat  yo ahh"]
 }
 tracks/62/type = "value"
 tracks/62/imported = false
@@ -2073,7 +2072,7 @@ visible = false
 z_index = 3
 offset_left = 9.0
 offset_top = 436.0
-offset_right = 127.014534
+offset_right = 127.0161
 offset_bottom = 477.0
 theme_override_font_sizes/normal_font_size = 7
 theme_override_styles/normal = SubResource("StyleBoxFlat_bsykj")

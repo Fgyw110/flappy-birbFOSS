@@ -9,6 +9,8 @@
 [ext_resource type="Script" uid="uid://dx0n1g0mucguh" path="res://script/dialogeuarea.gd" id="7_j1lgi"]
 [ext_resource type="PackedScene" uid="uid://bot1o35ik638d" path="res://Objects/enemys/ladybug.tscn" id="8_14yow"]
 [ext_resource type="PackedScene" uid="uid://b8x5olge4vt1i" path="res://Objects/enemys/enemy_shoot.tscn" id="9_syo4v"]
+[ext_resource type="Script" uid="uid://df7kgx6ll8nxc" path="res://script/playmusicclass.gd" id="10_ydy4o"]
+[ext_resource type="AudioStream" uid="uid://dwkgo1emd78cs" path="res://assets/sounds/music/birbs house.mp3" id="11_ka1eo"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b186v"]
 texture = ExtResource("2_hogx4")
@@ -336,7 +338,7 @@ metadata/_custom_type_script = "uid://dx0n1g0mucguh"
 shape = SubResource("RectangleShape2D_14yow")
 
 [node name="dialogute2" type="Area2D" parent="." unique_id=932882904 node_paths=PackedStringArray("plr")]
-position = Vector2(286, -175)
+position = Vector2(285, -116)
 scale = Vector2(9.239999, 6.56)
 script = ExtResource("7_j1lgi")
 DialogeList = Array[String](["...", "Dev, what did i just say...", "you have to get better enemys in my game"])
@@ -387,3 +389,8 @@ world = NodePath("..")
 
 [node name="CharacterBody2D" parent="." unique_id=472999202 instance=ExtResource("4_u3366")]
 position = Vector2(107, 385)
+
+[node name="musictoplay" type="Node2D" parent="." unique_id=1582047868]
+script = ExtResource("10_ydy4o")
+musicToPlay = ExtResource("11_ka1eo")
+metadata/_custom_type_script = "uid://df7kgx6ll8nxc"

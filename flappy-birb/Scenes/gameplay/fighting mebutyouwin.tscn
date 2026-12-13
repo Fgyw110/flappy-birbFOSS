@@ -364,12 +364,13 @@ position = Vector2(-54, 2)
 
 [node name="Label" type="Label" parent="Enemy" unique_id=1263581977]
 offset_left = -20.0
-offset_top = -32.0
+offset_top = -48.0
 offset_right = 20.0
 offset_bottom = -24.0
 theme_override_constants/outline_size = 3
 text = "11"
 horizontal_alignment = 1
+resize_font_to_fit = true
 
 [node name="Timer" type="Timer" parent="Enemy" unique_id=1808000557]
 wait_time = 10.0
@@ -480,5 +481,4 @@ resize_font_to_fit = true
 
 [node name="musictoplay" type="Node2D" parent="." unique_id=1455465502]
 script = ExtResource("8_f8km4")
-playing = false
 metadata/_custom_type_script = "uid://df7kgx6ll8nxc"

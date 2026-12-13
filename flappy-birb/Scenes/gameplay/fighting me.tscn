@@ -8,7 +8,7 @@
 [ext_resource type="Script" uid="uid://c7i1mcv8ypoqm" path="res://script/EnemyClass.gd" id="6_870q0"]
 [ext_resource type="Texture2D" uid="uid://bxe0gdeacqnna" path="res://assets/images/me.png" id="6_yi6d1"]
 [ext_resource type="Script" uid="uid://df7kgx6ll8nxc" path="res://script/playmusicclass.gd" id="8_1a5sy"]
-[ext_resource type="AudioStream" uid="uid://d3m13idi82cyn" path="res://assets/sounds/music/boss.mp3" id="9_ky143"]
+[ext_resource type="AudioStream" uid="uid://dttp3obk5skok" path="res://assets/sounds/music/boss.mp3" id="9_ky143"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4k540"]
 texture = ExtResource("2_vi3gl")
